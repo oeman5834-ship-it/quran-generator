@@ -1,6 +1,6 @@
 {
-  "total_generated": 221,
-  "last_reciter_idx": 11,
+  "total_generated": 222,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2214,6 +2214,16 @@
       "duration": 47.5,
       "video_id": "2nPaSPNghts",
       "date": "2026-11-28 08:06:30"
+    },
+    {
+      "surah": 70,
+      "surah_name": "المعارج",
+      "start_ayah": 42,
+      "end_ayah": 44,
+      "reciter": "أحمد العجمي",
+      "duration": 76.4,
+      "video_id": "X3R0kZHQqM4",
+      "date": "2026-11-28 14:33:19"
     }
   ]
 }
