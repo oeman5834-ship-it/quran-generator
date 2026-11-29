@@ -1,6 +1,6 @@
 {
-  "total_generated": 227,
-  "last_reciter_idx": 3,
+  "total_generated": 228,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2274,6 +2274,16 @@
       "duration": 55.2,
       "video_id": null,
       "date": "2026-11-29 19:33:50"
+    },
+    {
+      "surah": 28,
+      "surah_name": "القصص",
+      "start_ayah": 33,
+      "end_ayah": 34,
+      "reciter": "محمود خليل الحصري",
+      "duration": 49.2,
+      "video_id": null,
+      "date": "2026-11-29 20:05:27"
     }
   ]
 }
