@@ -1,6 +1,6 @@
 {
-  "total_generated": 229,
-  "last_reciter_idx": 5,
+  "total_generated": 230,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2294,6 +2294,16 @@
       "duration": 59.4,
       "video_id": "Lx2ZNfv7e2I",
       "date": "2026-11-29 20:29:03"
+    },
+    {
+      "surah": 96,
+      "surah_name": "العلق",
+      "start_ayah": 12,
+      "end_ayah": 19,
+      "reciter": "ماهر المعيقلي",
+      "duration": 40.9,
+      "video_id": "zBMMtOEd2Y8",
+      "date": "2026-11-29 23:14:17"
     }
   ]
 }
