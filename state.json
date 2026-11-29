@@ -1,6 +1,6 @@
 {
-  "total_generated": 228,
-  "last_reciter_idx": 4,
+  "total_generated": 229,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2284,6 +2284,16 @@
       "duration": 49.2,
       "video_id": null,
       "date": "2026-11-29 20:05:27"
+    },
+    {
+      "surah": 79,
+      "surah_name": "النازعات",
+      "start_ayah": 30,
+      "end_ayah": 40,
+      "reciter": "مشاري العفاسي",
+      "duration": 59.4,
+      "video_id": "Lx2ZNfv7e2I",
+      "date": "2026-11-29 20:29:03"
     }
   ]
 }
