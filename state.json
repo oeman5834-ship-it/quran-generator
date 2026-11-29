@@ -1,6 +1,6 @@
 {
-  "total_generated": 224,
-  "last_reciter_idx": 0,
+  "total_generated": 225,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2244,6 +2244,16 @@
       "duration": 51.4,
       "video_id": "nmsSBa_d0-E",
       "date": "2026-11-28 22:52:49"
+    },
+    {
+      "surah": 80,
+      "surah_name": "عبس",
+      "start_ayah": 19,
+      "end_ayah": 25,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 55.4,
+      "video_id": "_q05IxFKBVg",
+      "date": "2026-11-29 07:45:47"
     }
   ]
 }
