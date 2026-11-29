@@ -18,6 +18,7 @@ import random
 import logging
 import datetime
 import traceback
+import re
 import time
 import requests
 from pathlib import Path
@@ -63,6 +64,12 @@ FONTS_DIR = SCRIPT_DIR / "fonts"
 
 # Pexels API (Free nature backgrounds - see .env.example or GitHub Secrets)
 PEXELS_API_KEY = os.environ.get("PEXELS_API_KEY", "").strip()
+
+# Pixabay API (free nature video backgrounds; Pexels paused new keys)
+PIXABAY_API_KEY = os.environ.get("PIXABAY_API_KEY", "").strip()
+
+# Optional local library of your own background videos (committed to the repo)
+BACKGROUNDS_DIR = SCRIPT_DIR / "backgrounds"
 
 # Video settings (Reels format 9:16)
 VIDEO_WIDTH = 1080
@@ -429,6 +436,142 @@ def generate_local_background(output_path, duration=8.0):
     return output_path
 
 
+# Short queries for Pixabay (its search matches ALL words, so keep them brief)
+PIXABAY_QUERIES = [
+    "clouds timelapse", "ocean waves", "waterfall", "milky way", "aurora",
+    "foggy forest", "rain water", "snow mountain", "desert dunes",
+    "forest sunlight", "lake reflection", "river stream", "sunset clouds",
+    "moss forest", "bamboo forest", "winter forest", "blue water",
+    "sunrise mist", "stars night sky", "mountain fog",
+]
+
+# Extra words (matched as whole words) to skip on Pixabay results
+PIXABAY_EXTRA_BANNED = {
+    "surf", "surfer", "surfing", "swim", "swimmer", "swimming", "diver",
+    "tourist", "tourists", "boat", "ship", "city", "traffic", "street",
+    "car", "cars", "drone", "bridge", "building", "buildings",
+}
+
+
+def _pixabay_is_pure_nature(hit):
+    """Reuse the strict nature filter, plus whole-word extra bans."""
+    tags_str = str(hit.get("tags", ""))
+    adapted = {
+        "url": str(hit.get("pageURL", "")),
+        "tags": [t.strip() for t in tags_str.split(",") if t.strip()],
+        "user": {"name": str(hit.get("user", ""))},
+    }
+    if not is_strictly_pure_nature(adapted):
+        return False
+    words = set(re.split(r"[^a-z]+", (tags_str + " " + adapted["url"]).lower()))
+    return not (words & PIXABAY_EXTRA_BANNED)
+
+
+def _pick_pixabay_file(videos):
+    """Pick a file: prefer portrait; otherwise the smallest landscape >= 1080p."""
+    cands = []
+    for name, v in (videos or {}).items():
+        url, w, h = v.get("url"), v.get("width") or 0, v.get("height") or 0
+        size = v.get("size") or 0
+        if not url or not w or not h:
+            continue
+        if size and size > 60_000_000:  # skip very heavy files
+            continue
+        cands.append((w, h, size, url))
+    if not cands:
+        return None
+    portrait = [c for c in cands if c[1] > c[0] and c[0] >= 720]
+    if portrait:
+        return min(portrait, key=lambda c: c[0])[3]
+    landscape = [c for c in cands if c[1] >= 1080]
+    if landscape:
+        return min(landscape, key=lambda c: c[1])[3]
+    return max(cands, key=lambda c: c[1])[3]
+
+
+def fetch_pixabay_video(api_key):
+    """Download a pure-nature background from Pixabay. Returns a path, or None."""
+    for query in random.sample(PIXABAY_QUERIES, len(PIXABAY_QUERIES))[:8]:
+        params = {
+            "key": api_key,
+            "q": query,
+            "video_type": "film",
+            "per_page": 30,
+            "safesearch": "true",
+            "page": random.randint(1, 2),
+        }
+        logger.info(f"🔍 Searching Pixabay for pure nature: '{query}'")
+        try:
+            resp = safe_request("https://pixabay.com/api/videos/", params=params)
+            hits = resp.json().get("hits", [])
+        except requests.exceptions.HTTPError as e:
+            status = e.response.status_code if e.response is not None else 0
+            body = (e.response.text or "").lower() if e.response is not None else ""
+            if status in (401, 403) or (status == 400 and "key" in body):
+                logger.error("❌ Pixabay API key rejected. Check PIXABAY_API_KEY in GitHub Secrets.")
+                return None
+            continue
+        except Exception:
+            continue
+
+        good = [h for h in hits if _pixabay_is_pure_nature(h) and (h.get("duration") or 0) >= 5]
+        if not good:
+            logger.warning(f"⚠️ No verified pure-nature videos for '{query}', trying next query...")
+            continue
+
+        hit = random.choice(good)
+        url = _pick_pixabay_file(hit.get("videos"))
+        if not url:
+            continue
+
+        try:
+            logger.info("📥 Downloading verified pure nature video from Pixabay...")
+            video_resp = safe_request(url, timeout=120, headers={"User-Agent": "Mozilla/5.0"})
+            temp_path = AUDIO_DIR / "bg_video.mp4"
+            with open(temp_path, "wb") as f:
+                f.write(video_resp.content)
+            if temp_path.stat().st_size > 100_000:
+                return str(temp_path)
+            logger.warning("⚠️ Downloaded background too small, trying next query...")
+        except Exception as e:
+            logger.warning(f"⚠️ Background download failed: {e}. Trying next query...")
+    return None
+
+
+def pick_local_library_video():
+    """Pick a random video from the repo's backgrounds/ folder, if any."""
+    try:
+        if not BACKGROUNDS_DIR.exists():
+            return None
+        files = [p for p in BACKGROUNDS_DIR.iterdir()
+                 if p.suffix.lower() in (".mp4", ".mov", ".webm") and p.stat().st_size > 100_000]
+        if not files:
+            return None
+        choice = random.choice(files)
+        logger.info(f"🎞️ Using local background library: {choice.name}")
+        return str(choice)
+    except Exception:
+        return None
+
+
+def fetch_background_video(pexels_key=""):
+    """Pixabay -> local library -> Pexels (if a key exists) -> generated. Never fails."""
+    if PIXABAY_API_KEY:
+        path = fetch_pixabay_video(PIXABAY_API_KEY)
+        if path:
+            return path
+        logger.warning("⚠️ Pixabay gave no usable video. Trying other sources...")
+    else:
+        logger.warning("⚠️ PIXABAY_API_KEY is missing (add it to GitHub Secrets).")
+
+    path = pick_local_library_video()
+    if path:
+        return path
+
+    # Pexels code is kept in case you get a key later; it also falls back to the generated sky.
+    return fetch_pexels_video(pexels_key)
+
+
 def fetch_pexels_video(api_key):
     """
     Download vertical HD nature video from Pexels with STRICT 100% nature filtering.
@@ -673,7 +816,7 @@ def build_reel(surah, start_ayah, end_ayah, reciter, pexels_key):
     font_path = get_best_quran_font()
 
     # Download Background (100% Pure Nature Guaranteed)
-    bg_video_path = fetch_pexels_video(pexels_key)
+    bg_video_path = fetch_background_video(pexels_key)
 
     # Download Audio & Ayah Data (Target: 35s to 58s duration)
     MIN_DURATION_SHORTS = 35.0
