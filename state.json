@@ -1,6 +1,6 @@
 {
-  "total_generated": 230,
-  "last_reciter_idx": 6,
+  "total_generated": 231,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2304,6 +2304,16 @@
       "duration": 40.9,
       "video_id": "zBMMtOEd2Y8",
       "date": "2026-11-29 23:14:17"
+    },
+    {
+      "surah": 97,
+      "surah_name": "القدر",
+      "start_ayah": 3,
+      "end_ayah": 5,
+      "reciter": "سعود الشريم",
+      "duration": 23.6,
+      "video_id": "TK34plokst8",
+      "date": "2026-11-30 00:52:05"
     }
   ]
 }
