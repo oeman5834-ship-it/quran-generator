@@ -1,6 +1,6 @@
 {
-  "total_generated": 232,
-  "last_reciter_idx": 8,
+  "total_generated": 233,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2324,6 +2324,16 @@
       "duration": 44.1,
       "video_id": "EIX0yxQvPa8",
       "date": "2026-11-30 08:47:00"
+    },
+    {
+      "surah": 64,
+      "surah_name": "التغابن",
+      "start_ayah": 7,
+      "end_ayah": 9,
+      "reciter": "سعد الغامدي",
+      "duration": 64.1,
+      "video_id": "Q3eUmQq0UfI",
+      "date": "2026-11-30 17:32:40"
     }
   ]
 }
