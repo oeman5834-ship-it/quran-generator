@@ -1,6 +1,6 @@
 {
-  "total_generated": 231,
-  "last_reciter_idx": 7,
+  "total_generated": 232,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2314,6 +2314,16 @@
       "duration": 23.6,
       "video_id": "TK34plokst8",
       "date": "2026-11-30 00:52:05"
+    },
+    {
+      "surah": 51,
+      "surah_name": "الذاريات",
+      "start_ayah": 58,
+      "end_ayah": 60,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 44.1,
+      "video_id": "EIX0yxQvPa8",
+      "date": "2026-11-30 08:47:00"
     }
   ]
 }
