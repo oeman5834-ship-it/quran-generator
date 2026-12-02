@@ -1,6 +1,6 @@
 {
-  "total_generated": 236,
-  "last_reciter_idx": 12,
+  "total_generated": 237,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2364,6 +2364,16 @@
       "duration": 16.7,
       "video_id": "5XrJ9Va_mfk",
       "date": "2026-12-01 16:18:17"
+    },
+    {
+      "surah": 54,
+      "surah_name": "القمر",
+      "start_ayah": 27,
+      "end_ayah": 34,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 59.5,
+      "video_id": "kOMqUEEojTg",
+      "date": "2026-12-02 00:24:09"
     }
   ]
 }
