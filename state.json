@@ -1,6 +1,6 @@
 {
-  "total_generated": 238,
-  "last_reciter_idx": 0,
+  "total_generated": 239,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2384,6 +2384,16 @@
       "duration": 59.4,
       "video_id": "WrTzzOIHJK4",
       "date": "2026-12-02 09:27:35"
+    },
+    {
+      "surah": 92,
+      "surah_name": "الليل",
+      "start_ayah": 15,
+      "end_ayah": 21,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 61.2,
+      "video_id": "74FOCV2gq2c",
+      "date": "2026-12-02 14:44:24"
     }
   ]
 }
