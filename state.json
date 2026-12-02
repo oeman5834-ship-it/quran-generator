@@ -1,6 +1,6 @@
 {
-  "total_generated": 237,
-  "last_reciter_idx": 13,
+  "total_generated": 238,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2374,6 +2374,16 @@
       "duration": 59.5,
       "video_id": "kOMqUEEojTg",
       "date": "2026-12-02 00:24:09"
+    },
+    {
+      "surah": 27,
+      "surah_name": "النمل",
+      "start_ayah": 43,
+      "end_ayah": 44,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 59.4,
+      "video_id": "WrTzzOIHJK4",
+      "date": "2026-12-02 09:27:35"
     }
   ]
 }
