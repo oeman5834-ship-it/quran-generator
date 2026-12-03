@@ -1,6 +1,6 @@
 {
-  "total_generated": 240,
-  "last_reciter_idx": 2,
+  "total_generated": 241,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2404,6 +2404,16 @@
       "duration": 43.9,
       "video_id": "_wg7CT9cDzo",
       "date": "2026-12-02 21:49:05"
+    },
+    {
+      "surah": 26,
+      "surah_name": "الشعراء",
+      "start_ayah": 74,
+      "end_ayah": 79,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 60.0,
+      "video_id": "AUmWRwIeRFI",
+      "date": "2026-12-03 05:38:59"
     }
   ]
 }
