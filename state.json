@@ -1,6 +1,6 @@
 {
-  "total_generated": 242,
-  "last_reciter_idx": 4,
+  "total_generated": 243,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2424,6 +2424,16 @@
       "duration": 44.3,
       "video_id": "s7-1QB2HgGE",
       "date": "2026-12-03 13:49:14"
+    },
+    {
+      "surah": 15,
+      "surah_name": "الحجر",
+      "start_ayah": 50,
+      "end_ayah": 55,
+      "reciter": "مشاري العفاسي",
+      "duration": 55.4,
+      "video_id": "HRFpjSElMu8",
+      "date": "2026-12-03 19:00:31"
     }
   ]
 }
