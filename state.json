@@ -1,6 +1,6 @@
 {
-  "total_generated": 244,
-  "last_reciter_idx": 6,
+  "total_generated": 245,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2444,6 +2444,16 @@
       "duration": 52.3,
       "video_id": "7zOIDo9-Jek",
       "date": "2026-12-04 01:19:40"
+    },
+    {
+      "surah": 43,
+      "surah_name": "الزخرف",
+      "start_ayah": 66,
+      "end_ayah": 72,
+      "reciter": "سعود الشريم",
+      "duration": 59.6,
+      "video_id": "tCVIFRElxJc",
+      "date": "2026-12-04 06:26:33"
     }
   ]
 }
