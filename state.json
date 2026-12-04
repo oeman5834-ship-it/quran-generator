@@ -1,6 +1,6 @@
 {
-  "total_generated": 243,
-  "last_reciter_idx": 5,
+  "total_generated": 244,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2434,6 +2434,16 @@
       "duration": 55.4,
       "video_id": "HRFpjSElMu8",
       "date": "2026-12-03 19:00:31"
+    },
+    {
+      "surah": 83,
+      "surah_name": "المطففين",
+      "start_ayah": 29,
+      "end_ayah": 36,
+      "reciter": "ماهر المعيقلي",
+      "duration": 52.3,
+      "video_id": "7zOIDo9-Jek",
+      "date": "2026-12-04 01:19:40"
     }
   ]
 }
