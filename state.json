@@ -1,6 +1,6 @@
 {
-  "total_generated": 246,
-  "last_reciter_idx": 8,
+  "total_generated": 247,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2464,6 +2464,16 @@
       "duration": 29.8,
       "video_id": "ka-NWHCy2P4",
       "date": "2026-12-04 19:55:37"
+    },
+    {
+      "surah": 81,
+      "surah_name": "التكوير",
+      "start_ayah": 10,
+      "end_ayah": 24,
+      "reciter": "سعد الغامدي",
+      "duration": 58.5,
+      "video_id": "xKqakM-GlUQ",
+      "date": "2026-12-05 00:02:22"
     }
   ]
 }
