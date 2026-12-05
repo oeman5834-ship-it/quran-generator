@@ -1,6 +1,6 @@
 {
-  "total_generated": 250,
-  "last_reciter_idx": 12,
+  "total_generated": 251,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2504,6 +2504,16 @@
       "duration": 56.1,
       "video_id": "LCmKmyYSf6E",
       "date": "2026-12-05 19:33:55"
+    },
+    {
+      "surah": 88,
+      "surah_name": "الغاشية",
+      "start_ayah": 11,
+      "end_ayah": 25,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 59.9,
+      "video_id": "tx6bazBjOIU",
+      "date": "2026-12-05 23:24:05"
     }
   ]
 }
