@@ -1,6 +1,6 @@
 {
-  "total_generated": 247,
-  "last_reciter_idx": 9,
+  "total_generated": 248,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2474,6 +2474,16 @@
       "duration": 58.5,
       "video_id": "xKqakM-GlUQ",
       "date": "2026-12-05 00:02:22"
+    },
+    {
+      "surah": 95,
+      "surah_name": "التين",
+      "start_ayah": 3,
+      "end_ayah": 8,
+      "reciter": "ياسر الدوسري",
+      "duration": 39.0,
+      "video_id": "syaOlbK2Ck8",
+      "date": "2026-12-05 08:06:22"
     }
   ]
 }
