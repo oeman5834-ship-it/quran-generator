@@ -1,6 +1,6 @@
 {
-  "total_generated": 252,
-  "last_reciter_idx": 0,
+  "total_generated": 253,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2524,6 +2524,16 @@
       "duration": 55.9,
       "video_id": "h2L6AMizDEA",
       "date": "2026-12-06 07:53:11"
+    },
+    {
+      "surah": 50,
+      "surah_name": "ق",
+      "start_ayah": 34,
+      "end_ayah": 36,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 60.8,
+      "video_id": "MmDjv9sIu7c",
+      "date": "2026-12-06 14:47:41"
     }
   ]
 }
