@@ -1,6 +1,6 @@
 {
-  "total_generated": 254,
-  "last_reciter_idx": 2,
+  "total_generated": 255,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2544,6 +2544,16 @@
       "duration": 25.7,
       "video_id": "3EBx6eeEJgU",
       "date": "2026-12-06 19:31:30"
+    },
+    {
+      "surah": 86,
+      "surah_name": "الطارق",
+      "start_ayah": 14,
+      "end_ayah": 17,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 46.7,
+      "video_id": "P16KJhlLAqo",
+      "date": "2026-12-06 23:29:39"
     }
   ]
 }
