@@ -1,6 +1,6 @@
 {
-  "total_generated": 251,
-  "last_reciter_idx": 13,
+  "total_generated": 252,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2514,6 +2514,16 @@
       "duration": 59.9,
       "video_id": "tx6bazBjOIU",
       "date": "2026-12-05 23:24:05"
+    },
+    {
+      "surah": 80,
+      "surah_name": "عبس",
+      "start_ayah": 31,
+      "end_ayah": 42,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 55.9,
+      "video_id": "h2L6AMizDEA",
+      "date": "2026-12-06 07:53:11"
     }
   ]
 }
