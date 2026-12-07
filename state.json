@@ -1,6 +1,6 @@
 {
-  "total_generated": 255,
-  "last_reciter_idx": 3,
+  "total_generated": 256,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2554,6 +2554,16 @@
       "duration": 46.7,
       "video_id": "P16KJhlLAqo",
       "date": "2026-12-06 23:29:39"
+    },
+    {
+      "surah": 83,
+      "surah_name": "المطففين",
+      "start_ayah": 34,
+      "end_ayah": 36,
+      "reciter": "محمود خليل الحصري",
+      "duration": 40.0,
+      "video_id": "czalNZ0zJPY",
+      "date": "2026-12-07 08:38:10"
     }
   ]
 }
