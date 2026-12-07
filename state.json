@@ -1,6 +1,6 @@
 {
-  "total_generated": 256,
-  "last_reciter_idx": 4,
+  "total_generated": 257,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2564,6 +2564,16 @@
       "duration": 40.0,
       "video_id": "czalNZ0zJPY",
       "date": "2026-12-07 08:38:10"
+    },
+    {
+      "surah": 41,
+      "surah_name": "فصلت",
+      "start_ayah": 19,
+      "end_ayah": 21,
+      "reciter": "مشاري العفاسي",
+      "duration": 56.0,
+      "video_id": "2gzDYMEIZuw",
+      "date": "2026-12-07 17:34:26"
     }
   ]
 }
