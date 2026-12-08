@@ -1,6 +1,6 @@
 {
-  "total_generated": 259,
-  "last_reciter_idx": 7,
+  "total_generated": 260,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2594,6 +2594,16 @@
       "duration": 55.6,
       "video_id": "z65l-AmoqMc",
       "date": "2026-12-08 05:49:20"
+    },
+    {
+      "surah": 90,
+      "surah_name": "البلد",
+      "start_ayah": 12,
+      "end_ayah": 20,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 41.8,
+      "video_id": "CxTJa0jJZIY",
+      "date": "2026-12-08 11:07:05"
     }
   ]
 }
