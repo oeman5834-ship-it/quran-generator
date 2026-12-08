@@ -1,6 +1,6 @@
 {
-  "total_generated": 257,
-  "last_reciter_idx": 5,
+  "total_generated": 258,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2574,6 +2574,16 @@
       "duration": 56.0,
       "video_id": "2gzDYMEIZuw",
       "date": "2026-12-07 17:34:26"
+    },
+    {
+      "surah": 91,
+      "surah_name": "الشمس",
+      "start_ayah": 11,
+      "end_ayah": 15,
+      "reciter": "ماهر المعيقلي",
+      "duration": 40.4,
+      "video_id": "n6R2zRwbMus",
+      "date": "2026-12-08 00:47:17"
     }
   ]
 }
