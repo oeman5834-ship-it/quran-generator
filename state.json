@@ -1,6 +1,6 @@
 {
-  "total_generated": 258,
-  "last_reciter_idx": 6,
+  "total_generated": 259,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2584,6 +2584,16 @@
       "duration": 40.4,
       "video_id": "n6R2zRwbMus",
       "date": "2026-12-08 00:47:17"
+    },
+    {
+      "surah": 72,
+      "surah_name": "الجن",
+      "start_ayah": 1,
+      "end_ayah": 7,
+      "reciter": "سعود الشريم",
+      "duration": 55.6,
+      "video_id": "z65l-AmoqMc",
+      "date": "2026-12-08 05:49:20"
     }
   ]
 }
