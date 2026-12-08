@@ -1,6 +1,6 @@
 {
-  "total_generated": 261,
-  "last_reciter_idx": 9,
+  "total_generated": 262,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2614,6 +2614,16 @@
       "duration": 22.9,
       "video_id": "vQnbAXPgBS0",
       "date": "2026-12-08 17:33:28"
+    },
+    {
+      "surah": 78,
+      "surah_name": "النبأ",
+      "start_ayah": 5,
+      "end_ayah": 17,
+      "reciter": "ياسر الدوسري",
+      "duration": 59.4,
+      "video_id": "zu8NSDjy5Rc",
+      "date": "2026-12-08 22:42:51"
     }
   ]
 }
