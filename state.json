@@ -1,6 +1,6 @@
 {
-  "total_generated": 264,
-  "last_reciter_idx": 12,
+  "total_generated": 265,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2644,6 +2644,16 @@
       "duration": 60.5,
       "video_id": "_eA64StOBCY",
       "date": "2026-12-09 11:46:13"
+    },
+    {
+      "surah": 17,
+      "surah_name": "الإسراء",
+      "start_ayah": 87,
+      "end_ayah": 90,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 55.7,
+      "video_id": "DltgSgwN4XM",
+      "date": "2026-12-09 19:30:14"
     }
   ]
 }
