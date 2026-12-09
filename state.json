@@ -1,6 +1,6 @@
 {
-  "total_generated": 263,
-  "last_reciter_idx": 11,
+  "total_generated": 264,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2634,6 +2634,16 @@
       "duration": 57.4,
       "video_id": "5XDZF83bSoA",
       "date": "2026-12-09 02:50:05"
+    },
+    {
+      "surah": 89,
+      "surah_name": "الفجر",
+      "start_ayah": 19,
+      "end_ayah": 27,
+      "reciter": "أحمد العجمي",
+      "duration": 60.5,
+      "video_id": "_eA64StOBCY",
+      "date": "2026-12-09 11:46:13"
     }
   ]
 }
