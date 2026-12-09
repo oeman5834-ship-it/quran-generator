@@ -1,6 +1,6 @@
 {
-  "total_generated": 262,
-  "last_reciter_idx": 10,
+  "total_generated": 263,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2624,6 +2624,16 @@
       "duration": 59.4,
       "video_id": "zu8NSDjy5Rc",
       "date": "2026-12-08 22:42:51"
+    },
+    {
+      "surah": 96,
+      "surah_name": "العلق",
+      "start_ayah": 8,
+      "end_ayah": 19,
+      "reciter": "ناصر القطامي",
+      "duration": 57.4,
+      "video_id": "5XDZF83bSoA",
+      "date": "2026-12-09 02:50:05"
     }
   ]
 }
