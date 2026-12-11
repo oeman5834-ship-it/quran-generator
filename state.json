@@ -1,6 +1,6 @@
 {
-  "total_generated": 267,
-  "last_reciter_idx": 1,
+  "total_generated": 268,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2674,6 +2674,16 @@
       "duration": 53.9,
       "video_id": "U4uvYRartmU",
       "date": "2026-12-10 07:00:54"
+    },
+    {
+      "surah": 78,
+      "surah_name": "النبأ",
+      "start_ayah": 38,
+      "end_ayah": 40,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 69.3,
+      "video_id": "GaibcLWbh_s",
+      "date": "2026-12-11 04:46:07"
     }
   ]
 }
