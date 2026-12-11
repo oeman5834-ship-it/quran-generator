@@ -1,6 +1,6 @@
 {
-  "total_generated": 269,
-  "last_reciter_idx": 3,
+  "total_generated": 270,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2694,6 +2694,16 @@
       "duration": 45.8,
       "video_id": "Ardm3X5ptOw",
       "date": "2026-12-11 08:39:44"
+    },
+    {
+      "surah": 70,
+      "surah_name": "المعارج",
+      "start_ayah": 40,
+      "end_ayah": 43,
+      "reciter": "محمود خليل الحصري",
+      "duration": 55.3,
+      "video_id": "cOJBiW1Ivzw",
+      "date": "2026-12-11 15:30:01"
     }
   ]
 }
