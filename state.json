@@ -1,6 +1,6 @@
 {
-  "total_generated": 270,
-  "last_reciter_idx": 4,
+  "total_generated": 271,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2704,6 +2704,16 @@
       "duration": 55.3,
       "video_id": "cOJBiW1Ivzw",
       "date": "2026-12-11 15:30:01"
+    },
+    {
+      "surah": 77,
+      "surah_name": "المرسلات",
+      "start_ayah": 42,
+      "end_ayah": 49,
+      "reciter": "مشاري العفاسي",
+      "duration": 56.1,
+      "video_id": "tqzfwkpJCu4",
+      "date": "2026-12-11 22:27:31"
     }
   ]
 }
