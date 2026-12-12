@@ -1,6 +1,6 @@
 {
-  "total_generated": 272,
-  "last_reciter_idx": 6,
+  "total_generated": 273,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2724,6 +2724,16 @@
       "duration": 59.4,
       "video_id": "jxNYl8kBoGo",
       "date": "2026-12-12 04:35:04"
+    },
+    {
+      "surah": 81,
+      "surah_name": "التكوير",
+      "start_ayah": 23,
+      "end_ayah": 29,
+      "reciter": "سعود الشريم",
+      "duration": 41.5,
+      "video_id": "sAX6Y8mubLQ",
+      "date": "2026-12-12 08:54:06"
     }
   ]
 }
