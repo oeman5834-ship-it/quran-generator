@@ -1,6 +1,6 @@
 {
-  "total_generated": 273,
-  "last_reciter_idx": 7,
+  "total_generated": 274,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2734,6 +2734,16 @@
       "duration": 41.5,
       "video_id": "sAX6Y8mubLQ",
       "date": "2026-12-12 08:54:06"
+    },
+    {
+      "surah": 45,
+      "surah_name": "الجاثية",
+      "start_ayah": 15,
+      "end_ayah": 17,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 52.4,
+      "video_id": "TkDAvyWe6Eo",
+      "date": "2026-12-12 15:01:24"
     }
   ]
 }
