@@ -1,6 +1,6 @@
 {
-  "total_generated": 271,
-  "last_reciter_idx": 5,
+  "total_generated": 272,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2714,6 +2714,16 @@
       "duration": 56.1,
       "video_id": "tqzfwkpJCu4",
       "date": "2026-12-11 22:27:31"
+    },
+    {
+      "surah": 90,
+      "surah_name": "البلد",
+      "start_ayah": 5,
+      "end_ayah": 19,
+      "reciter": "ماهر المعيقلي",
+      "duration": 59.4,
+      "video_id": "jxNYl8kBoGo",
+      "date": "2026-12-12 04:35:04"
     }
   ]
 }
