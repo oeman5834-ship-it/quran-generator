@@ -1,6 +1,6 @@
 {
-  "total_generated": 274,
-  "last_reciter_idx": 8,
+  "total_generated": 275,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2744,6 +2744,16 @@
       "duration": 52.4,
       "video_id": "TkDAvyWe6Eo",
       "date": "2026-12-12 15:01:24"
+    },
+    {
+      "surah": 59,
+      "surah_name": "الحشر",
+      "start_ayah": 6,
+      "end_ayah": 7,
+      "reciter": "سعد الغامدي",
+      "duration": 72.7,
+      "video_id": "d3GrMdLmsVs",
+      "date": "2026-12-12 21:08:22"
     }
   ]
 }
