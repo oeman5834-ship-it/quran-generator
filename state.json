@@ -1,6 +1,6 @@
 {
-  "total_generated": 276,
-  "last_reciter_idx": 10,
+  "total_generated": 277,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2764,6 +2764,16 @@
       "duration": 72.6,
       "video_id": "E0zhVGe9g9U",
       "date": "2026-12-13 03:19:58"
+    },
+    {
+      "surah": 87,
+      "surah_name": "الأعلى",
+      "start_ayah": 15,
+      "end_ayah": 19,
+      "reciter": "ناصر القطامي",
+      "duration": 40.4,
+      "video_id": "J3H6zhstYbs",
+      "date": "2026-12-13 06:58:44"
     }
   ]
 }
