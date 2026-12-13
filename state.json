@@ -1,6 +1,6 @@
 {
-  "total_generated": 278,
-  "last_reciter_idx": 12,
+  "total_generated": 279,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2784,6 +2784,16 @@
       "duration": 46.1,
       "video_id": "sDTlmJ7umO4",
       "date": "2026-12-13 13:40:11"
+    },
+    {
+      "surah": 98,
+      "surah_name": "البينة",
+      "start_ayah": 2,
+      "end_ayah": 6,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 56.7,
+      "video_id": "tszOHT4fEvY",
+      "date": "2026-12-13 20:24:16"
     }
   ]
 }
