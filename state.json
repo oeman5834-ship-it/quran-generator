@@ -1,6 +1,6 @@
 {
-  "total_generated": 277,
-  "last_reciter_idx": 11,
+  "total_generated": 278,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2774,6 +2774,16 @@
       "duration": 40.4,
       "video_id": "J3H6zhstYbs",
       "date": "2026-12-13 06:58:44"
+    },
+    {
+      "surah": 92,
+      "surah_name": "الليل",
+      "start_ayah": 12,
+      "end_ayah": 21,
+      "reciter": "أحمد العجمي",
+      "duration": 46.1,
+      "video_id": "sDTlmJ7umO4",
+      "date": "2026-12-13 13:40:11"
     }
   ]
 }
