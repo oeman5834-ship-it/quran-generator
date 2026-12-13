@@ -1,6 +1,6 @@
 {
-  "total_generated": 275,
-  "last_reciter_idx": 9,
+  "total_generated": 276,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2754,6 +2754,16 @@
       "duration": 72.7,
       "video_id": "d3GrMdLmsVs",
       "date": "2026-12-12 21:08:22"
+    },
+    {
+      "surah": 66,
+      "surah_name": "التحريم",
+      "start_ayah": 7,
+      "end_ayah": 8,
+      "reciter": "ياسر الدوسري",
+      "duration": 72.6,
+      "video_id": "E0zhVGe9g9U",
+      "date": "2026-12-13 03:19:58"
     }
   ]
 }
