@@ -1,6 +1,6 @@
 {
-  "total_generated": 280,
-  "last_reciter_idx": 0,
+  "total_generated": 281,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2804,6 +2804,16 @@
       "duration": 30.0,
       "video_id": "Qwslk1gQ3iE",
       "date": "2026-12-14 02:41:55"
+    },
+    {
+      "surah": 8,
+      "surah_name": "الأنفال",
+      "start_ayah": 68,
+      "end_ayah": 69,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 50.6,
+      "video_id": "PPsi_x2fdWE",
+      "date": "2026-12-14 07:10:47"
     }
   ]
 }
