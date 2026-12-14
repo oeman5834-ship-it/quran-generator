@@ -1,6 +1,6 @@
 {
-  "total_generated": 281,
-  "last_reciter_idx": 1,
+  "total_generated": 282,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2814,6 +2814,16 @@
       "duration": 50.6,
       "video_id": "PPsi_x2fdWE",
       "date": "2026-12-14 07:10:47"
+    },
+    {
+      "surah": 80,
+      "surah_name": "عبس",
+      "start_ayah": 29,
+      "end_ayah": 39,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 57.0,
+      "video_id": "j5u8AbBm6B0",
+      "date": "2026-12-14 14:37:37"
     }
   ]
 }
