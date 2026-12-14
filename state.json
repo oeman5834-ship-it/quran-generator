@@ -1,6 +1,6 @@
 {
-  "total_generated": 282,
-  "last_reciter_idx": 2,
+  "total_generated": 283,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2824,6 +2824,16 @@
       "duration": 57.0,
       "video_id": "j5u8AbBm6B0",
       "date": "2026-12-14 14:37:37"
+    },
+    {
+      "surah": 1,
+      "surah_name": "الفاتحة",
+      "start_ayah": 1,
+      "end_ayah": 5,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 58.1,
+      "video_id": "9Ado7hhc7FI",
+      "date": "2026-12-14 23:27:28"
     }
   ]
 }
