@@ -1,6 +1,6 @@
 {
-  "total_generated": 285,
-  "last_reciter_idx": 5,
+  "total_generated": 286,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2854,6 +2854,16 @@
       "duration": 55.6,
       "video_id": "PBAmFLJRt3g",
       "date": "2026-12-15 13:27:03"
+    },
+    {
+      "surah": 50,
+      "surah_name": "ق",
+      "start_ayah": 14,
+      "end_ayah": 21,
+      "reciter": "ماهر المعيقلي",
+      "duration": 60.9,
+      "video_id": "iiFH7bHsswU",
+      "date": "2026-12-15 19:48:10"
     }
   ]
 }
