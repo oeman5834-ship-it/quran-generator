@@ -1,6 +1,6 @@
 {
-  "total_generated": 283,
-  "last_reciter_idx": 3,
+  "total_generated": 284,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2834,6 +2834,16 @@
       "duration": 58.1,
       "video_id": "9Ado7hhc7FI",
       "date": "2026-12-14 23:27:28"
+    },
+    {
+      "surah": 22,
+      "surah_name": "الحج",
+      "start_ayah": 65,
+      "end_ayah": 65,
+      "reciter": "محمود خليل الحصري",
+      "duration": 46.3,
+      "video_id": "73Aa-B9uXZE",
+      "date": "2026-12-15 08:59:15"
     }
   ]
 }
