@@ -1,6 +1,6 @@
 {
-  "total_generated": 287,
-  "last_reciter_idx": 7,
+  "total_generated": 288,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2874,6 +2874,16 @@
       "duration": 25.8,
       "video_id": "joomd45nW-8",
       "date": "2026-12-16 01:34:23"
+    },
+    {
+      "surah": 78,
+      "surah_name": "النبأ",
+      "start_ayah": 7,
+      "end_ayah": 20,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 61.5,
+      "video_id": "s6uBnxtGXmo",
+      "date": "2026-12-16 05:18:28"
     }
   ]
 }
