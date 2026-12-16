@@ -1,6 +1,6 @@
 {
-  "total_generated": 292,
-  "last_reciter_idx": 12,
+  "total_generated": 293,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2924,6 +2924,16 @@
       "duration": 41.8,
       "video_id": "p00EvP--C-4",
       "date": "2026-12-16 20:27:42"
+    },
+    {
+      "surah": 79,
+      "surah_name": "النازعات",
+      "start_ayah": 24,
+      "end_ayah": 33,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 55.1,
+      "video_id": "NJCrSIw4bLk",
+      "date": "2026-12-16 23:33:39"
     }
   ]
 }
