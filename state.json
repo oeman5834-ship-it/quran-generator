@@ -1,6 +1,6 @@
 {
-  "total_generated": 286,
-  "last_reciter_idx": 6,
+  "total_generated": 287,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2864,6 +2864,16 @@
       "duration": 60.9,
       "video_id": "iiFH7bHsswU",
       "date": "2026-12-15 19:48:10"
+    },
+    {
+      "surah": 107,
+      "surah_name": "الماعون",
+      "start_ayah": 1,
+      "end_ayah": 7,
+      "reciter": "سعود الشريم",
+      "duration": 25.8,
+      "video_id": "joomd45nW-8",
+      "date": "2026-12-16 01:34:23"
     }
   ]
 }
