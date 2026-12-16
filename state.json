@@ -1,6 +1,6 @@
 {
-  "total_generated": 289,
-  "last_reciter_idx": 9,
+  "total_generated": 290,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2894,6 +2894,16 @@
       "duration": 56.3,
       "video_id": "W2qZSrFyegA",
       "date": "2026-12-16 08:13:13"
+    },
+    {
+      "surah": 27,
+      "surah_name": "النمل",
+      "start_ayah": 12,
+      "end_ayah": 14,
+      "reciter": "ياسر الدوسري",
+      "duration": 49.8,
+      "video_id": "1dDZGfiCsK4",
+      "date": "2026-12-16 11:52:07"
     }
   ]
 }
