@@ -1,6 +1,6 @@
 {
-  "total_generated": 288,
-  "last_reciter_idx": 8,
+  "total_generated": 289,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2884,6 +2884,16 @@
       "duration": 61.5,
       "video_id": "s6uBnxtGXmo",
       "date": "2026-12-16 05:18:28"
+    },
+    {
+      "surah": 78,
+      "surah_name": "النبأ",
+      "start_ayah": 1,
+      "end_ayah": 13,
+      "reciter": "سعد الغامدي",
+      "duration": 56.3,
+      "video_id": "W2qZSrFyegA",
+      "date": "2026-12-16 08:13:13"
     }
   ]
 }
