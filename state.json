@@ -1,6 +1,6 @@
 {
-  "total_generated": 290,
-  "last_reciter_idx": 10,
+  "total_generated": 291,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2904,6 +2904,16 @@
       "duration": 49.8,
       "video_id": "1dDZGfiCsK4",
       "date": "2026-12-16 11:52:07"
+    },
+    {
+      "surah": 56,
+      "surah_name": "الواقعة",
+      "start_ayah": 88,
+      "end_ayah": 95,
+      "reciter": "ناصر القطامي",
+      "duration": 61.2,
+      "video_id": "zmRiyhD9UCc",
+      "date": "2026-12-16 16:25:12"
     }
   ]
 }
