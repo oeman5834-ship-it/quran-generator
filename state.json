@@ -1,6 +1,6 @@
 {
-  "total_generated": 291,
-  "last_reciter_idx": 11,
+  "total_generated": 292,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2914,6 +2914,16 @@
       "duration": 61.2,
       "video_id": "zmRiyhD9UCc",
       "date": "2026-12-16 16:25:12"
+    },
+    {
+      "surah": 101,
+      "surah_name": "القارعة",
+      "start_ayah": 6,
+      "end_ayah": 11,
+      "reciter": "أحمد العجمي",
+      "duration": 41.8,
+      "video_id": "p00EvP--C-4",
+      "date": "2026-12-16 20:27:42"
     }
   ]
 }
