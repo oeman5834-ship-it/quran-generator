@@ -1,6 +1,6 @@
 {
-  "total_generated": 296,
-  "last_reciter_idx": 2,
+  "total_generated": 297,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2964,6 +2964,16 @@
       "duration": 15.4,
       "video_id": "mHXzreLRp5E",
       "date": "2026-12-17 17:20:46"
+    },
+    {
+      "surah": 109,
+      "surah_name": "الكافرون",
+      "start_ayah": 1,
+      "end_ayah": 6,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 55.6,
+      "video_id": "EhZzDFBgy4I",
+      "date": "2026-12-17 21:25:21"
     }
   ]
 }
