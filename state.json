@@ -1,6 +1,6 @@
 {
-  "total_generated": 293,
-  "last_reciter_idx": 13,
+  "total_generated": 294,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2934,6 +2934,16 @@
       "duration": 55.1,
       "video_id": "NJCrSIw4bLk",
       "date": "2026-12-16 23:33:39"
+    },
+    {
+      "surah": 82,
+      "surah_name": "الانفطار",
+      "start_ayah": 11,
+      "end_ayah": 19,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 47.6,
+      "video_id": "AnXf_8AarWU",
+      "date": "2026-12-17 06:11:14"
     }
   ]
 }
