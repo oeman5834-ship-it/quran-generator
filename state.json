@@ -1,6 +1,6 @@
 {
-  "total_generated": 297,
-  "last_reciter_idx": 3,
+  "total_generated": 298,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2974,6 +2974,16 @@
       "duration": 55.6,
       "video_id": "EhZzDFBgy4I",
       "date": "2026-12-17 21:25:21"
+    },
+    {
+      "surah": 93,
+      "surah_name": "الضحى",
+      "start_ayah": 9,
+      "end_ayah": 11,
+      "reciter": "محمود خليل الحصري",
+      "duration": 43.4,
+      "video_id": "aCi4QaNmS18",
+      "date": "2026-12-18 05:42:17"
     }
   ]
 }
