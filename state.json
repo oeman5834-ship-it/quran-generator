@@ -1,6 +1,6 @@
 {
-  "total_generated": 299,
-  "last_reciter_idx": 5,
+  "total_generated": 300,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2994,6 +2994,16 @@
       "duration": 59.5,
       "video_id": "i3LLmZ8l6-M",
       "date": "2026-12-18 11:44:42"
+    },
+    {
+      "surah": 88,
+      "surah_name": "الغاشية",
+      "start_ayah": 5,
+      "end_ayah": 21,
+      "reciter": "ماهر المعيقلي",
+      "duration": 59.8,
+      "video_id": "yr3AKuxn3Mk",
+      "date": "2026-12-18 17:00:23"
     }
   ]
 }
