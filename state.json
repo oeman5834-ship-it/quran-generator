@@ -1,6 +1,6 @@
 {
-  "total_generated": 298,
-  "last_reciter_idx": 4,
+  "total_generated": 299,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2984,6 +2984,16 @@
       "duration": 43.4,
       "video_id": "aCi4QaNmS18",
       "date": "2026-12-18 05:42:17"
+    },
+    {
+      "surah": 26,
+      "surah_name": "الشعراء",
+      "start_ayah": 23,
+      "end_ayah": 28,
+      "reciter": "مشاري العفاسي",
+      "duration": 59.5,
+      "video_id": "i3LLmZ8l6-M",
+      "date": "2026-12-18 11:44:42"
     }
   ]
 }
