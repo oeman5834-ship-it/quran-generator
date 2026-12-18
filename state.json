@@ -1,6 +1,6 @@
 {
-  "total_generated": 300,
-  "last_reciter_idx": 6,
+  "total_generated": 301,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3004,6 +3004,16 @@
       "duration": 59.8,
       "video_id": "yr3AKuxn3Mk",
       "date": "2026-12-18 17:00:23"
+    },
+    {
+      "surah": 56,
+      "surah_name": "الواقعة",
+      "start_ayah": 71,
+      "end_ayah": 84,
+      "reciter": "سعود الشريم",
+      "duration": 60.1,
+      "video_id": "SirfiJ1qdSE",
+      "date": "2026-12-18 21:19:00"
     }
   ]
 }
