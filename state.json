@@ -1,6 +1,6 @@
 {
-  "total_generated": 303,
-  "last_reciter_idx": 9,
+  "total_generated": 304,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3034,6 +3034,16 @@
       "duration": 59.1,
       "video_id": "eH_315-SQEI",
       "date": "2026-12-19 11:06:01"
+    },
+    {
+      "surah": 111,
+      "surah_name": "المسد",
+      "start_ayah": 3,
+      "end_ayah": 5,
+      "reciter": "ياسر الدوسري",
+      "duration": 26.6,
+      "video_id": "YUW1740Df7A",
+      "date": "2026-12-19 16:03:43"
     }
   ]
 }
