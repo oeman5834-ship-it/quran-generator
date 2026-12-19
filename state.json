@@ -1,6 +1,6 @@
 {
-  "total_generated": 304,
-  "last_reciter_idx": 10,
+  "total_generated": 305,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3044,6 +3044,16 @@
       "duration": 26.6,
       "video_id": "YUW1740Df7A",
       "date": "2026-12-19 16:03:43"
+    },
+    {
+      "surah": 63,
+      "surah_name": "المنافقون",
+      "start_ayah": 10,
+      "end_ayah": 11,
+      "reciter": "ناصر القطامي",
+      "duration": 54.7,
+      "video_id": "t6brqOT3rwY",
+      "date": "2026-12-19 20:24:35"
     }
   ]
 }
