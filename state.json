@@ -1,6 +1,6 @@
 {
-  "total_generated": 302,
-  "last_reciter_idx": 8,
+  "total_generated": 303,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3024,6 +3024,16 @@
       "duration": 60.7,
       "video_id": "HYZMZ4dXiOs",
       "date": "2026-12-19 05:35:09"
+    },
+    {
+      "surah": 51,
+      "surah_name": "الذاريات",
+      "start_ayah": 2,
+      "end_ayah": 15,
+      "reciter": "سعد الغامدي",
+      "duration": 59.1,
+      "video_id": "eH_315-SQEI",
+      "date": "2026-12-19 11:06:01"
     }
   ]
 }
