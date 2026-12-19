@@ -1,6 +1,6 @@
 {
-  "total_generated": 301,
-  "last_reciter_idx": 7,
+  "total_generated": 302,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3014,6 +3014,16 @@
       "duration": 60.1,
       "video_id": "SirfiJ1qdSE",
       "date": "2026-12-18 21:19:00"
+    },
+    {
+      "surah": 81,
+      "surah_name": "التكوير",
+      "start_ayah": 3,
+      "end_ayah": 22,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 60.7,
+      "video_id": "HYZMZ4dXiOs",
+      "date": "2026-12-19 05:35:09"
     }
   ]
 }
