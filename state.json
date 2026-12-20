@@ -1,6 +1,6 @@
 {
-  "total_generated": 308,
-  "last_reciter_idx": 0,
+  "total_generated": 309,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3084,6 +3084,16 @@
       "duration": 30.0,
       "video_id": "oN9sTUWz5Mc",
       "date": "2026-12-20 16:19:04"
+    },
+    {
+      "surah": 109,
+      "surah_name": "الكافرون",
+      "start_ayah": 3,
+      "end_ayah": 6,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 40.6,
+      "video_id": "Y0mlXRajK4U",
+      "date": "2026-12-20 20:41:13"
     }
   ]
 }
