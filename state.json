@@ -1,6 +1,6 @@
 {
-  "total_generated": 307,
-  "last_reciter_idx": 13,
+  "total_generated": 308,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3074,6 +3074,16 @@
       "duration": 27.7,
       "video_id": "BElmPA72_kM",
       "date": "2026-12-20 11:10:29"
+    },
+    {
+      "surah": 94,
+      "surah_name": "الشرح",
+      "start_ayah": 5,
+      "end_ayah": 8,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 30.0,
+      "video_id": "oN9sTUWz5Mc",
+      "date": "2026-12-20 16:19:04"
     }
   ]
 }
