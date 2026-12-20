@@ -1,6 +1,6 @@
 {
-  "total_generated": 305,
-  "last_reciter_idx": 11,
+  "total_generated": 306,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3054,6 +3054,16 @@
       "duration": 54.7,
       "video_id": "t6brqOT3rwY",
       "date": "2026-12-19 20:24:35"
+    },
+    {
+      "surah": 15,
+      "surah_name": "الحجر",
+      "start_ayah": 51,
+      "end_ayah": 56,
+      "reciter": "أحمد العجمي",
+      "duration": 57.3,
+      "video_id": "rYlmyxs3JcY",
+      "date": "2026-12-20 05:26:51"
     }
   ]
 }
