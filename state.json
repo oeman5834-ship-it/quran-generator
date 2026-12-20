@@ -1,6 +1,6 @@
 {
-  "total_generated": 306,
-  "last_reciter_idx": 12,
+  "total_generated": 307,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3064,6 +3064,16 @@
       "duration": 57.3,
       "video_id": "rYlmyxs3JcY",
       "date": "2026-12-20 05:26:51"
+    },
+    {
+      "surah": 105,
+      "surah_name": "الفيل",
+      "start_ayah": 1,
+      "end_ayah": 5,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 27.7,
+      "video_id": "BElmPA72_kM",
+      "date": "2026-12-20 11:10:29"
     }
   ]
 }
