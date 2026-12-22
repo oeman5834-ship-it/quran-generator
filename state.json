@@ -1,6 +1,6 @@
 {
-  "total_generated": 312,
-  "last_reciter_idx": 4,
+  "total_generated": 313,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3124,6 +3124,16 @@
       "duration": 60.5,
       "video_id": "7NGbzz-Z7sE",
       "date": "2026-12-21 20:29:11"
+    },
+    {
+      "surah": 2,
+      "surah_name": "البقرة",
+      "start_ayah": 224,
+      "end_ayah": 227,
+      "reciter": "مشاري العفاسي",
+      "duration": 58.6,
+      "video_id": "ZRT9i3qw0JU",
+      "date": "2026-12-22 06:59:47"
     }
   ]
 }
