@@ -1,6 +1,6 @@
 {
-  "total_generated": 319,
-  "last_reciter_idx": 11,
+  "total_generated": 320,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3194,6 +3194,16 @@
       "duration": 21.9,
       "video_id": "OOXVbXMY3Q0",
       "date": "2026-12-23 18:09:30"
+    },
+    {
+      "surah": 113,
+      "surah_name": "الفلق",
+      "start_ayah": 2,
+      "end_ayah": 5,
+      "reciter": "أحمد العجمي",
+      "duration": 24.1,
+      "video_id": "HasuKcsVKA8",
+      "date": "2026-12-23 22:01:17"
     }
   ]
 }
