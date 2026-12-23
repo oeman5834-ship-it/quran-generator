@@ -1,6 +1,6 @@
 {
-  "total_generated": 318,
-  "last_reciter_idx": 10,
+  "total_generated": 319,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3184,6 +3184,16 @@
       "duration": 39.9,
       "video_id": "UEwx79i2W2U",
       "date": "2026-12-23 12:44:17"
+    },
+    {
+      "surah": 113,
+      "surah_name": "الفلق",
+      "start_ayah": 3,
+      "end_ayah": 5,
+      "reciter": "ناصر القطامي",
+      "duration": 21.9,
+      "video_id": "OOXVbXMY3Q0",
+      "date": "2026-12-23 18:09:30"
     }
   ]
 }
