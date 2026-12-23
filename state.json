@@ -1,6 +1,6 @@
 {
-  "total_generated": 317,
-  "last_reciter_idx": 9,
+  "total_generated": 318,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3174,6 +3174,16 @@
       "duration": 39.6,
       "video_id": "7SiyWKWP8rw",
       "date": "2026-12-23 06:19:37"
+    },
+    {
+      "surah": 84,
+      "surah_name": "الانشقاق",
+      "start_ayah": 19,
+      "end_ayah": 25,
+      "reciter": "ياسر الدوسري",
+      "duration": 39.9,
+      "video_id": "UEwx79i2W2U",
+      "date": "2026-12-23 12:44:17"
     }
   ]
 }
