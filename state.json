@@ -1,6 +1,6 @@
 {
-  "total_generated": 316,
-  "last_reciter_idx": 8,
+  "total_generated": 317,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3164,6 +3164,16 @@
       "duration": 28.8,
       "video_id": "U9GMKUG30CM",
       "date": "2026-12-22 22:11:26"
+    },
+    {
+      "surah": 86,
+      "surah_name": "الطارق",
+      "start_ayah": 11,
+      "end_ayah": 17,
+      "reciter": "سعد الغامدي",
+      "duration": 39.6,
+      "video_id": "7SiyWKWP8rw",
+      "date": "2026-12-23 06:19:37"
     }
   ]
 }
