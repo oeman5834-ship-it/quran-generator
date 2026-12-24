@@ -1,6 +1,6 @@
 {
-  "total_generated": 323,
-  "last_reciter_idx": 1,
+  "total_generated": 324,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3234,6 +3234,16 @@
       "duration": 60.1,
       "video_id": "PmQt4ndRb-0",
       "date": "2026-12-24 17:58:40"
+    },
+    {
+      "surah": 46,
+      "surah_name": "الأحقاف",
+      "start_ayah": 21,
+      "end_ayah": 23,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 57.5,
+      "video_id": "375Opi61MsY",
+      "date": "2026-12-24 22:06:22"
     }
   ]
 }
