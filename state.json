@@ -1,6 +1,6 @@
 {
-  "total_generated": 324,
-  "last_reciter_idx": 2,
+  "total_generated": 325,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3244,6 +3244,16 @@
       "duration": 57.5,
       "video_id": "375Opi61MsY",
       "date": "2026-12-24 22:06:22"
+    },
+    {
+      "surah": 5,
+      "surah_name": "المائدة",
+      "start_ayah": 30,
+      "end_ayah": 31,
+      "reciter": "أحمد العجمي",
+      "duration": 45.0,
+      "video_id": "bnX19vuNEtI",
+      "date": "2026-12-24 23:53:26"
     }
   ]
 }
