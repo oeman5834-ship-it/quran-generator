@@ -1,6 +1,6 @@
 {
-  "total_generated": 320,
-  "last_reciter_idx": 12,
+  "total_generated": 321,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3204,6 +3204,16 @@
       "duration": 24.1,
       "video_id": "HasuKcsVKA8",
       "date": "2026-12-23 22:01:17"
+    },
+    {
+      "surah": 6,
+      "surah_name": "الأنعام",
+      "start_ayah": 64,
+      "end_ayah": 67,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 54.6,
+      "video_id": "a5-kqhM5ORs",
+      "date": "2026-12-24 06:30:06"
     }
   ]
 }
