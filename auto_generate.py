@@ -128,7 +128,14 @@ SURAH_NAMES = [
 ]
 
 # 14 World Renowned Reciters on EveryAyah
+# ACTIVE reciters: only Ahmed Al-Ajamy (no copyright notices so far).
 RECITERS = [
+    {'id': 'Ahmed_ibn_Ali_al-Ajamy_64kbps_QuranExplorer.Com', 'name': 'أحمد العجمي'},
+]
+
+# DISABLED reciters (NOT used). They got copyright claims/blocks on their recordings.
+# To re-enable one, move its line up into RECITERS above.
+DISABLED_RECITERS = [
     {'id': 'Abdul_Basit_Murattal_64kbps', 'name': 'عبدالباسط عبدالصمد (مرتل)'},
     {'id': 'AbdulSamad_64kbps_QuranExplorer.Com', 'name': 'عبدالباسط عبدالصمد (مجود)'},
     {'id': 'Minshawy_Murattal_128kbps', 'name': 'محمد صديق المنشاوي (مرتل)'},
@@ -141,9 +148,24 @@ RECITERS = [
     {'id': 'Ghamadi_40kbps', 'name': 'سعد الغامدي'},
     {'id': 'Yasser_Ad-Dussary_128kbps', 'name': 'ياسر الدوسري'},
     {'id': 'Nasser_Alqatami_128kbps', 'name': 'ناصر القطامي'},
-    {'id': 'Ahmed_ibn_Ali_al-Ajamy_64kbps_QuranExplorer.Com', 'name': 'أحمد العجمي'},
     {'id': 'Abu_Bakr_Ash-Shaatree_128kbps', 'name': 'أبو بكر الشاطري'},
 ]
+
+# Reciters to SKIP (e.g. ones whose recordings got a copyright claim).
+# Add the reciter 'id' from the RECITERS list above, or set the EXCLUDED_RECITERS
+# environment variable (comma-separated ids) without editing this file.
+EXCLUDED_RECITER_IDS = {"Ghamadi_40kbps"}
+EXCLUDED_RECITER_IDS |= {
+    x.strip() for x in os.environ.get("EXCLUDED_RECITERS", "").split(",") if x.strip()
+}
+
+# If this set is NOT empty, ONLY these reciters are used (trial mode).
+# Use set() (empty) to rotate through all non-excluded reciters.
+# Can also be set without editing the file: ONLY_RECITERS="id1,id2" environment variable.
+ONLY_RECITER_IDS = {"Ahmed_ibn_Ali_al-Ajamy_64kbps_QuranExplorer.Com"}
+_only_env = {x.strip() for x in os.environ.get("ONLY_RECITERS", "").split(",") if x.strip()}
+if _only_env:
+    ONLY_RECITER_IDS = _only_env
 
 # ============================================================
 # STRICT Pure Nature Search Queries (0% Humans, 0% Living Beings)
@@ -290,7 +312,22 @@ def save_state(state):
 def pick_next_reciter(state):
     """Select the next reciter in round-robin fashion for infinite variety."""
     current_idx = state.get("last_reciter_idx", 0)
-    next_idx = (current_idx + 1) % len(RECITERS)
+    n = len(RECITERS)
+    next_idx = (current_idx + 1) % n
+    found = False
+    for use_only in ((True, False) if ONLY_RECITER_IDS else (False,)):
+        for step in range(n):
+            cand = (current_idx + 1 + step) % n
+            rid = RECITERS[cand]['id']
+            if rid in EXCLUDED_RECITER_IDS:
+                continue
+            if use_only and rid not in ONLY_RECITER_IDS:
+                continue
+            next_idx = cand
+            found = True
+            break
+        if found:
+            break
     state["last_reciter_idx"] = next_idx
     reciter = RECITERS[next_idx]
     logger.info(f"🎙️ Selected Reciter: {reciter['name']}")
