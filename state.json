@@ -1,6 +1,6 @@
 {
-  "total_generated": 321,
-  "last_reciter_idx": 13,
+  "total_generated": 322,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3214,6 +3214,16 @@
       "duration": 54.6,
       "video_id": "a5-kqhM5ORs",
       "date": "2026-12-24 06:30:06"
+    },
+    {
+      "surah": 104,
+      "surah_name": "الهمزة",
+      "start_ayah": 7,
+      "end_ayah": 9,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 40.4,
+      "video_id": "A04wAy4GVlk",
+      "date": "2026-12-24 12:51:05"
     }
   ]
 }
