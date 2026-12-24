@@ -1,6 +1,6 @@
 {
-  "total_generated": 322,
-  "last_reciter_idx": 0,
+  "total_generated": 323,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3224,6 +3224,16 @@
       "duration": 40.4,
       "video_id": "A04wAy4GVlk",
       "date": "2026-12-24 12:51:05"
+    },
+    {
+      "surah": 79,
+      "surah_name": "النازعات",
+      "start_ayah": 32,
+      "end_ayah": 39,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 60.1,
+      "video_id": "PmQt4ndRb-0",
+      "date": "2026-12-24 17:58:40"
     }
   ]
 }
