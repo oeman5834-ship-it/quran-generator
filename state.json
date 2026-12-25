@@ -1,5 +1,5 @@
 {
-  "total_generated": 326,
+  "total_generated": 327,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3264,6 +3264,16 @@
       "duration": 16.7,
       "video_id": "Or79kHtf2Gg",
       "date": "2026-12-25 06:28:27"
+    },
+    {
+      "surah": 85,
+      "surah_name": "البروج",
+      "start_ayah": 7,
+      "end_ayah": 10,
+      "reciter": "أحمد العجمي",
+      "duration": 48.7,
+      "video_id": "As6lsbBIlM8",
+      "date": "2026-12-25 12:39:33"
     }
   ]
 }
