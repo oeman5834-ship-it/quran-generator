@@ -1,5 +1,5 @@
 {
-  "total_generated": 325,
+  "total_generated": 326,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3254,6 +3254,16 @@
       "duration": 45.0,
       "video_id": "bnX19vuNEtI",
       "date": "2026-12-24 23:53:26"
+    },
+    {
+      "surah": 108,
+      "surah_name": "الكوثر",
+      "start_ayah": 2,
+      "end_ayah": 3,
+      "reciter": "أحمد العجمي",
+      "duration": 16.7,
+      "video_id": "Or79kHtf2Gg",
+      "date": "2026-12-25 06:28:27"
     }
   ]
 }
