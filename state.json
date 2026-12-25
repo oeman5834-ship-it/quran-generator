@@ -1,5 +1,5 @@
 {
-  "total_generated": 328,
+  "total_generated": 329,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3284,6 +3284,16 @@
       "duration": 51.8,
       "video_id": "MIx2xdZjZd4",
       "date": "2026-12-25 18:00:46"
+    },
+    {
+      "surah": 81,
+      "surah_name": "التكوير",
+      "start_ayah": 7,
+      "end_ayah": 21,
+      "reciter": "أحمد العجمي",
+      "duration": 57.7,
+      "video_id": "jflO0Bxqieo",
+      "date": "2026-12-25 22:04:41"
     }
   ]
 }
