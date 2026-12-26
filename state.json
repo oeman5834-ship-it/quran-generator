@@ -1,5 +1,5 @@
 {
-  "total_generated": 330,
+  "total_generated": 331,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3304,6 +3304,16 @@
       "duration": 39.6,
       "video_id": "IsNd8-WyFoc",
       "date": "2026-12-26 06:18:51"
+    },
+    {
+      "surah": 20,
+      "surah_name": "طه",
+      "start_ayah": 31,
+      "end_ayah": 39,
+      "reciter": "أحمد العجمي",
+      "duration": 59.9,
+      "video_id": "GMugfAte7R4",
+      "date": "2026-12-26 12:02:15"
     }
   ]
 }
