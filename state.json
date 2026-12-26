@@ -1,5 +1,5 @@
 {
-  "total_generated": 332,
+  "total_generated": 333,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3324,6 +3324,16 @@
       "duration": 75.7,
       "video_id": "J_4DLXbENnA",
       "date": "2026-12-26 17:03:04"
+    },
+    {
+      "surah": 93,
+      "surah_name": "الضحى",
+      "start_ayah": 5,
+      "end_ayah": 11,
+      "reciter": "أحمد العجمي",
+      "duration": 40.2,
+      "video_id": "uMIbHoDRefY",
+      "date": "2026-12-26 21:02:17"
     }
   ]
 }
