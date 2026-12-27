@@ -1,5 +1,5 @@
 {
-  "total_generated": 334,
+  "total_generated": 335,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3344,6 +3344,16 @@
       "duration": 59.8,
       "video_id": "mPgRciqmA_0",
       "date": "2026-12-27 06:12:16"
+    },
+    {
+      "surah": 66,
+      "surah_name": "التحريم",
+      "start_ayah": 1,
+      "end_ayah": 3,
+      "reciter": "أحمد العجمي",
+      "duration": 69.9,
+      "video_id": "hErba482KcY",
+      "date": "2026-12-27 12:09:54"
     }
   ]
 }
