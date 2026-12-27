@@ -1,5 +1,5 @@
 {
-  "total_generated": 335,
+  "total_generated": 336,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3354,6 +3354,16 @@
       "duration": 69.9,
       "video_id": "hErba482KcY",
       "date": "2026-12-27 12:09:54"
+    },
+    {
+      "surah": 72,
+      "surah_name": "الجن",
+      "start_ayah": 10,
+      "end_ayah": 13,
+      "reciter": "أحمد العجمي",
+      "duration": 57.2,
+      "video_id": "W0pEbwmKDCg",
+      "date": "2026-12-27 17:37:36"
     }
   ]
 }
