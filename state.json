@@ -1,5 +1,5 @@
 {
-  "total_generated": 339,
+  "total_generated": 340,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3394,6 +3394,16 @@
       "duration": 59.2,
       "video_id": "lDdxn78zvMk",
       "date": "2026-12-28 14:53:34"
+    },
+    {
+      "surah": 99,
+      "surah_name": "الزلزلة",
+      "start_ayah": 5,
+      "end_ayah": 8,
+      "reciter": "أحمد العجمي",
+      "duration": 43.9,
+      "video_id": "IIYtqR8dGZE",
+      "date": "2026-12-28 21:45:08"
     }
   ]
 }
