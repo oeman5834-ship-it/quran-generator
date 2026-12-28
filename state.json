@@ -1,5 +1,5 @@
 {
-  "total_generated": 338,
+  "total_generated": 339,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3384,6 +3384,16 @@
       "duration": 40.4,
       "video_id": "ylACKkg5Qyc",
       "date": "2026-12-28 06:59:29"
+    },
+    {
+      "surah": 88,
+      "surah_name": "الغاشية",
+      "start_ayah": 7,
+      "end_ayah": 20,
+      "reciter": "أحمد العجمي",
+      "duration": 59.2,
+      "video_id": "lDdxn78zvMk",
+      "date": "2026-12-28 14:53:34"
     }
   ]
 }
