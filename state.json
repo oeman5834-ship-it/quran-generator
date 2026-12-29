@@ -1,5 +1,5 @@
 {
-  "total_generated": 343,
+  "total_generated": 344,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3434,6 +3434,16 @@
       "duration": 25.1,
       "video_id": "B4wsNgMJQ04",
       "date": "2026-12-29 13:58:33"
+    },
+    {
+      "surah": 91,
+      "surah_name": "الشمس",
+      "start_ayah": 5,
+      "end_ayah": 15,
+      "reciter": "أحمد العجمي",
+      "duration": 53.9,
+      "video_id": "lbaBNIvE24g",
+      "date": "2026-12-29 19:05:54"
     }
   ]
 }
