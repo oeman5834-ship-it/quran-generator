@@ -1,5 +1,5 @@
 {
-  "total_generated": 341,
+  "total_generated": 342,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3414,6 +3414,16 @@
       "duration": 61.1,
       "video_id": "PjirruzDcGw",
       "date": "2026-12-29 01:16:59"
+    },
+    {
+      "surah": 3,
+      "surah_name": "آل عمران",
+      "start_ayah": 127,
+      "end_ayah": 130,
+      "reciter": "أحمد العجمي",
+      "duration": 59.2,
+      "video_id": "-tdJCEAzV3Y",
+      "date": "2026-12-29 07:29:31"
     }
   ]
 }
