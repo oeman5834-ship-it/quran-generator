@@ -1,5 +1,5 @@
 {
-  "total_generated": 342,
+  "total_generated": 343,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3424,6 +3424,16 @@
       "duration": 59.2,
       "video_id": "-tdJCEAzV3Y",
       "date": "2026-12-29 07:29:31"
+    },
+    {
+      "surah": 106,
+      "surah_name": "قريش",
+      "start_ayah": 1,
+      "end_ayah": 4,
+      "reciter": "أحمد العجمي",
+      "duration": 25.1,
+      "video_id": "B4wsNgMJQ04",
+      "date": "2026-12-29 13:58:33"
     }
   ]
 }
