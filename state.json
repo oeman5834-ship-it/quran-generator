@@ -1,5 +1,5 @@
 {
-  "total_generated": 340,
+  "total_generated": 341,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3404,6 +3404,16 @@
       "duration": 43.9,
       "video_id": "IIYtqR8dGZE",
       "date": "2026-12-28 21:45:08"
+    },
+    {
+      "surah": 98,
+      "surah_name": "البينة",
+      "start_ayah": 1,
+      "end_ayah": 5,
+      "reciter": "أحمد العجمي",
+      "duration": 61.1,
+      "video_id": "PjirruzDcGw",
+      "date": "2026-12-29 01:16:59"
     }
   ]
 }
