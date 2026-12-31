@@ -1,5 +1,5 @@
 {
-  "total_generated": 352,
+  "total_generated": 353,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3524,6 +3524,16 @@
       "duration": 50.6,
       "video_id": "4zorENjTXzs",
       "date": "2026-12-31 19:02:57"
+    },
+    {
+      "surah": 40,
+      "surah_name": "غافر",
+      "start_ayah": 12,
+      "end_ayah": 15,
+      "reciter": "أحمد العجمي",
+      "duration": 58.4,
+      "video_id": "-Ty7xL2UBws",
+      "date": "2026-12-31 22:48:19"
     }
   ]
 }
