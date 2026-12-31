@@ -1,5 +1,5 @@
 {
-  "total_generated": 350,
+  "total_generated": 351,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3504,6 +3504,16 @@
       "duration": 59.1,
       "video_id": "wtq7R4c6xow",
       "date": "2026-12-31 06:55:18"
+    },
+    {
+      "surah": 90,
+      "surah_name": "البلد",
+      "start_ayah": 10,
+      "end_ayah": 20,
+      "reciter": "أحمد العجمي",
+      "duration": 50.9,
+      "video_id": "8uRwls1KyNU",
+      "date": "2026-12-31 13:32:30"
     }
   ]
 }
