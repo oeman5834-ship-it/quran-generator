@@ -1,5 +1,5 @@
 {
-  "total_generated": 349,
+  "total_generated": 350,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3494,6 +3494,16 @@
       "duration": 57.8,
       "video_id": "ZK1QPJV7g6Q",
       "date": "2026-12-30 23:20:26"
+    },
+    {
+      "surah": 79,
+      "surah_name": "النازعات",
+      "start_ayah": 27,
+      "end_ayah": 38,
+      "reciter": "أحمد العجمي",
+      "duration": 59.1,
+      "video_id": "wtq7R4c6xow",
+      "date": "2026-12-31 06:55:18"
     }
   ]
 }
