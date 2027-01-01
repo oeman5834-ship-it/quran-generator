@@ -1,5 +1,5 @@
 {
-  "total_generated": 355,
+  "total_generated": 356,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3554,6 +3554,16 @@
       "duration": 59.0,
       "video_id": "Y6EVyMmxMJE",
       "date": "2027-01-01 14:03:12"
+    },
+    {
+      "surah": 78,
+      "surah_name": "النبأ",
+      "start_ayah": 14,
+      "end_ayah": 23,
+      "reciter": "أحمد العجمي",
+      "duration": 57.4,
+      "video_id": "i8RcbRXSWjA",
+      "date": "2027-01-01 19:05:24"
     }
   ]
 }
