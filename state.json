@@ -1,5 +1,5 @@
 {
-  "total_generated": 354,
+  "total_generated": 355,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3544,6 +3544,16 @@
       "duration": 59.1,
       "video_id": "TDjBMSQZf3o",
       "date": "2027-01-01 07:21:59"
+    },
+    {
+      "surah": 87,
+      "surah_name": "الأعلى",
+      "start_ayah": 1,
+      "end_ayah": 13,
+      "reciter": "أحمد العجمي",
+      "duration": 59.0,
+      "video_id": "Y6EVyMmxMJE",
+      "date": "2027-01-01 14:03:12"
     }
   ]
 }
