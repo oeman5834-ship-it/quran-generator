@@ -1,5 +1,5 @@
 {
-  "total_generated": 353,
+  "total_generated": 354,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3534,6 +3534,16 @@
       "duration": 58.4,
       "video_id": "-Ty7xL2UBws",
       "date": "2026-12-31 22:48:19"
+    },
+    {
+      "surah": 56,
+      "surah_name": "الواقعة",
+      "start_ayah": 60,
+      "end_ayah": 69,
+      "reciter": "أحمد العجمي",
+      "duration": 59.1,
+      "video_id": "TDjBMSQZf3o",
+      "date": "2027-01-01 07:21:59"
     }
   ]
 }
