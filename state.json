@@ -1,5 +1,5 @@
 {
-  "total_generated": 358,
+  "total_generated": 359,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3584,6 +3584,16 @@
       "duration": 59.3,
       "video_id": "okiFPGD_7i8",
       "date": "2027-01-02 06:52:12"
+    },
+    {
+      "surah": 110,
+      "surah_name": "النصر",
+      "start_ayah": 1,
+      "end_ayah": 3,
+      "reciter": "أحمد العجمي",
+      "duration": 24.6,
+      "video_id": "JVlyI9DfZ_8",
+      "date": "2027-01-02 12:39:07"
     }
   ]
 }
