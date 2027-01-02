@@ -1,5 +1,5 @@
 {
-  "total_generated": 359,
+  "total_generated": 360,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -3594,6 +3594,16 @@
       "duration": 24.6,
       "video_id": "JVlyI9DfZ_8",
       "date": "2027-01-02 12:39:07"
+    },
+    {
+      "surah": 84,
+      "surah_name": "الانشقاق",
+      "start_ayah": 11,
+      "end_ayah": 22,
+      "reciter": "أحمد العجمي",
+      "duration": 57.6,
+      "video_id": "65uFgjXqOuc",
+      "date": "2027-01-02 17:35:21"
     }
   ]
 }
